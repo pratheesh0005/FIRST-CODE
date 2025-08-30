@@ -1,5 +1,5 @@
 !DOCTYPE html>
-<html lang="eng">
+<html lang="en">
 <head
 
 ><title>R.PRATHEESH RAJAN</title>
@@ -68,14 +68,14 @@
  <h2 style="color:black">ANYTHING TYPE IN THIS SCREEN THAT SHOWS IN THE CORNER  OF THE WEBSITE!!!</h2>
 <div id="input-area">
     <input type="text" id="userinput" placeholder="TYPE YOUR MESSAGE">
-    <button onclick="addmessage()">send</button>
+    <button onclick="addMessage()">send</button>
 </div>
 <div id="corner-box">
 <!--message willappear here-->
 </div>
 <script>
     function addMessage(){
-        const input=document.getElementByid('userinput');
+        const input=document.getElementById('userinput');
         const text =input.value.trim();
         if(text!==""){
             const box=document.getElementbyId('corner-box');
@@ -84,7 +84,7 @@
             msg.textContent=text;
             box.appendChild(msg);
             input.value="";
-            box.scrolltop=box.scrollheight;//AUTO-SCROLL BOBOTTOM
+            box.scrollTop=box.scrollHeight;//AUTO-SCROLL BOTTOM
         }
     }
 </script>
