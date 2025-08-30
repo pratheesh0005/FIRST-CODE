@@ -1,0 +1,92 @@
+!DOCTYPE html>
+<html lang="eng">
+<head
+
+><title>R.PRATHEESH RAJAN</title>
+<link rel="icon" type="image/x-icon" href="IMAGES/images (5).jpeg">
+
+
+    <meta charset="UTF-8">
+    <style>
+        body{
+         
+        background-image: url("IMAGES/images\ \(10\).jpeg");
+        background-repeat: no-repeat;
+        background-attachment: fixed; 
+        background-size:cover; 
+        background-position: center; 
+        font-family: Arial, Helvetica, sans-serif;
+        padding: 15px;
+
+    
+    }
+    #input-area{margin-bottom: 20px;
+        
+    }
+    input[type="text"]{
+        padding: 8px;
+        width: 250px;
+        border-style: ridge;
+        border-color:black;
+    }
+    button{padding: 8px 12px;
+    background-color:rgb(43, 226, 192);
+    color:black;
+    border-color:black;
+    border-radius:5px;
+    margin: left 5px;
+    cursor:pointer;
+}
+#corner-box {
+   position:fixed;
+    bottom:10px;
+    right:10px;
+    width:250px;
+    max-height:300px;
+    overflow-y:auto;
+    background:antiquewhite;
+    padding:10px;
+    border-radius:10px;
+    box-shadow:0 0 8px rgba(0, 0, 0, 0.2);
+    
+}
+.message{
+    background: #e0ffe0;
+    margin:5px 0;
+    padding:6px;
+    border-radius:5px;
+    font: size 14px;
+
+}
+
+
+
+    </style>
+ 
+</head>
+<body>
+ <h2 style="color:black">ANYTHING TYPE IN THIS SCREEN THAT SHOWS IN THE CORNER  OF THE WEBSITE!!!</h2>
+<div id="input-area">
+    <input type="text" id="userinput" placeholder="TYPE YOUR MESSAGE">
+    <button onclick="addmessage()">send</button>
+</div>
+<div id="corner-box">
+<!--message willappear here-->
+</div>
+<script>
+    function addMessage(){
+        const input=document.getElementByid('userinput');
+        const text =input.value.trim();
+        if(text!==""){
+            const box=document.getElementbyId('corner-box');
+            const msg=document.createElement('div');
+            msg.classname='message';
+            msg.textContent=text;
+            box.appendChild(msg);
+            input.value="";
+            box.scrolltop=box.scrollheight;//AUTO-SCROLL BOBOTTOM
+        }
+    }
+</script>
+</body>
+</html>
